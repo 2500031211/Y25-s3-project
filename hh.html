@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Upload Your Art | ArtGallery</title>
+  <link rel="stylesheet" href="gallery.css" />
+</head>
+<body>
+    <div class="gigg">
+  <header>
+    <h1>🎨 Submit Your Artwork</h1>
+      <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="hh.html" class="active">Upload</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main>
+    
+    <form id="uploadForm">
+      <fieldset>
+        <legend>User Registration</legend>
+        <label>Name: <input type="text" id="name" required /></label>
+        <label>Email: <input type="email" id="email" required /></label>
+        <label>Password: <input type="password" id="password" required /></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Artwork Details</legend>
+        <label>Title: <input type="text" id="title" required /></label>
+        <label>Description: <textarea id="description" required></textarea></label>
+        <label>Upload Image: <input type="file" id="artFile" accept="image/*" required /></label>
+      </fieldset>
+
+      <button type="submit">Submit Artwork</button>
+    </form>
+
+    <div id="message"></div>
+
+  </main>
+  </div>
+
+  
+</body>
+</html>
